@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.hhtravel.travelcalculator",
+    "sha256_cert_fingerprints": ["61:DF:F0:E6:45:21:36:64:58:67:95:07:26:B7:58:8E:27:86:5B:83:17:25:AB:6F:2E:3D:6F:67:C3:21:61:CB"]
+  }
+}]

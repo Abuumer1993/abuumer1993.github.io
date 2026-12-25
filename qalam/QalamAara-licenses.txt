@@ -1,0 +1,10 @@
+Free components used in QalamAara (keep this notice if you share or sell the software)
+Paper.js (MIT) | PDF.js (Apache-2.0) | HarfBuzz / harfbuzzjs (MIT) | ImageTracerJS (Unlicense)
+ONNX Runtime Web (MIT) | Real-ESRGAN model, (c) Xintao Wang (BSD-3-Clause) | JSZip (MIT)
+Fonts (SIL OFL 1.1): Noto Nastaliq Urdu, Gulzar, Amiri, Aref Ruqaa, Reem Kufi, Lateef, Rakkas
+Icons: Material Icons (Apache-2.0), Simple Icons (CC0; brand names and logos belong to their owners)
+
+
+Quran text: The Noble Qur'an Encyclopedia (quranenc.com), via quran-json 3.1.2, CC-BY-4.0.
+Font: Great Vibes, SIL Open Font License 1.1.
+Spelling word lists: derived from wordfreq (CC-BY-SA 4.0); English filtered with dictionary-en (MIT and BSD).
